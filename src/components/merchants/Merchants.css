@@ -1,0 +1,121 @@
+.merchant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+/* Add Merchant Button */
+.merchant-header .btn.primary {
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.merchant-header .btn.primary:hover {
+  background-color: #4338ca;
+  box-shadow: 0 4px 10px rgba(79, 70, 229, 0.25);
+}
+
+.merchant-header .btn.primary:active {
+  transform: translateY(1px);
+}
+/* Merchant Controls */
+.merchant-controls {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.merchant-controls input,
+.merchant-controls select {
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* Table */
+.merchant-table-wrapper {
+  background: #fff;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.merchant-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.merchant-table th,
+.merchant-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  color: black;
+}
+
+.merchant-table th {
+  background: #f9fafb;
+  font-weight: 600;
+}
+
+/* Status */
+.status.active {
+  background: #d1fae5;
+  color: #065f46;
+}
+.status.paused {
+  background: #fef3c7;
+  color: #92400e;
+}
+.status.blocked {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Risk */
+.risk.low {
+  color: #065f46;
+}
+.risk.medium {
+  color: #92400e;
+}
+.risk.high {
+  color: #991b1b;
+}
+.btn-edit {
+  background: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.btn-edit:hover {
+  background: var(--primary-color);
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .merchant-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .merchant-header .btn.primary {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,87 @@
+/* ======================
+   Dashboard Layout
+   ====================== */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  background: var(--surface-color);
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.stat-card p {
+  color: var(--muted-text);
+  font-size: 0.85rem;
+}
+
+.stat-card h3 {
+  margin-top: 0.3rem;
+  font-size: 1.4rem;
+}
+
+.stat-card.danger h3 {
+  color: var(--risk-high);
+}
+
+/* ======================
+   Visualization
+   ====================== */
+
+.dashboard-visual {
+  margin-top: 1.5rem;
+}
+
+.bar-chart {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.bar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.bar-item span {
+  width: 60px;
+  text-transform: capitalize;
+  font-size: 0.85rem;
+}
+
+.bar-track {
+  flex: 1;
+  background: var(--border-color);
+  border-radius: 6px;
+  overflow: hidden;
+  height: 10px;
+}
+
+.bar {
+  height: 100%;
+}
+
+.bar.low {
+  background: var(--risk-low);
+}
+
+.bar.medium {
+  background: var(--risk-medium);
+}
+
+.bar.high {
+  background: var(--risk-high);
+}
+@media (max-width: 600px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}

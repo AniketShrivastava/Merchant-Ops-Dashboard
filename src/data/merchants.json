@@ -1,0 +1,47 @@
+[
+  {
+    "id": "MERCH-1001",
+    "name": "Alpha Stores",
+    "country": "India",
+    "status": "active",
+    "monthlyVolume": 125000,
+    "chargebackRatio": 0.4,
+    "riskLevel": "low"
+  },
+  {
+    "id": "MERCH-1002",
+    "name": "Beta Traders",
+    "country": "USA",
+    "status": "paused",
+    "monthlyVolume": 82000,
+    "chargebackRatio": 1.8,
+    "riskLevel": "medium"
+  },
+  {
+    "id": "MERCH-1003",
+    "name": "Gamma Payments",
+    "country": "UK",
+    "status": "active",
+    "monthlyVolume": 210000,
+    "chargebackRatio": 0.9,
+    "riskLevel": "low"
+  },
+  {
+    "id": "MERCH-1004",
+    "name": "Delta Solutions",
+    "country": "Germany",
+    "status": "blocked",
+    "monthlyVolume": 45000,
+    "chargebackRatio": 3.2,
+    "riskLevel": "high"
+  },
+  {
+    "id": "MERCH-1005",
+    "name": "Epsilon Corp",
+    "country": "Singapore",
+    "status": "active",
+    "monthlyVolume": 98000,
+    "chargebackRatio": 1.1,
+    "riskLevel": "medium"
+  }
+]

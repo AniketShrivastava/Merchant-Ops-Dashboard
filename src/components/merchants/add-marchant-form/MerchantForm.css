@@ -1,0 +1,136 @@
+.merchant-form {
+  max-width: 420px;
+  margin: auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  font-family: system-ui;
+}
+
+.merchant-form h2 {
+  margin-bottom: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.field label {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.field input,
+.field select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #4f46e5;
+  outline: none;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+
+button {
+  /* width: 100%; */
+  padding: 12px;
+  border-radius: 6px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+button:hover:not(:disabled) {
+  background: #4338ca;
+}
+
+button:disabled {
+  background: #c7c7c7;
+  cursor: not-allowed;
+}
+/* =========================
+   Mobile Responsive Styles
+   ========================= */
+@media (max-width: 640px) {
+
+  /* Modal container */
+  .modal {
+    width: 95%;
+    max-width: 95%;
+    padding: 1rem;
+    border-radius: 10px;
+  }
+
+  /* Form itself */
+  .merchant-form {
+    padding: 0;
+  }
+
+  .merchant-form h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  /* Form fields */
+  .field {
+    margin-bottom: 0.75rem;
+  }
+
+  .field label {
+    font-size: 0.85rem;
+  }
+
+  .field input,
+  .field select {
+    width: 100%;
+    font-size: 0.9rem;
+    padding: 0.6rem;
+  }
+
+  /* Action buttons (Add / Close) */
+  .form-actions {
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 1rem;
+  }
+
+  .form-actions button {
+    width: 100%;
+    padding: 0.65rem;
+    font-size: 0.9rem;
+  }
+
+  /* Warning / error messages */
+  .warning,
+  .error {
+    font-size: 0.8rem;
+  }
+}
+@media (max-height: 600px) {
+  .modal {
+    max-height: 90vh;
+    overflow-y: auto;
+  }
+}
