@@ -11,7 +11,7 @@
 .modal {
   background: #fff;
   padding: 2rem;
-  width: 420px;
+  min-width: 420px;
   border-radius: 12px;
   color: black;
 }

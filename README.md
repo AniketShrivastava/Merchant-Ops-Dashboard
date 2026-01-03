@@ -1,86 +1,121 @@
-#  Merchant Ops Dashboard
+# 📊 Merchant Ops Dashboard
 
-A responsive **Merchant Operations Dashboard** built with **React**, featuring merchant management, analytics, pagination, add/edit flows, and dark/light theming.
+A modern **Merchant Operations Dashboard** built with **React + Vite**, designed to manage merchants, analyze risk, and visualize business metrics through interactive charts and tables.
+
+This project demonstrates **real‑world admin dashboard patterns** including CRUD operations, filtering, pagination, charts, theming, and drill‑down interactions.
 
 ---
 
-##  Features
+## 🚀 Features Overview
 
-###  Layout & Navigation
-- Top navigation bar with app title **Merchant Ops Dashboard**
-- Sidebar navigation to switch between:
+### 🧭 Layout & Navigation
+- Top navigation with app title **Merchant Ops Dashboard**
+- Sidebar navigation:
   - Dashboard
   - Merchants
-- Responsive design for desktop & mobile
-- Mobile sidebar toggle with overlay
+- Responsive layout (desktop + mobile)
+- Mobile sidebar with overlay
 
 ---
 
-###  Dashboard
-- Dynamic summary statistics calculated from merchant data:
+### 📊 Dashboard
+- Dynamic metrics calculated from merchant data:
   - Total Monthly Volume
   - Average Success Rate
   - Active Merchants Count
-  - High Risk Merchants Count
-- Simple visualization:
-  - Volume grouped by Risk Level
-  - Mini bar chart (CSS-based, no chart library)
-- Updates automatically when merchant data changes
+  - High‑Risk Merchants Count
+- **Two interactive charts**:
+  1. **Monthly Volume by Risk Level**
+  2. **Merchant Count by Status**
+- Multi‑color bars (risk‑wise & status‑wise)
+- Chart drill‑down:
+  - Clicking a bar opens a modal with underlying merchant data
+- Filters:
+  - Status filter
+  - Risk filter
+- Fully responsive charts using **Recharts**
 
 ---
 
-### Merchants Management
+### 🧾 Merchants Management
 - Merchant table with:
   - Name
   - Country
-  - Status (active / paused / blocked)
+  - Status (Active / Paused / Blocked)
   - Monthly Volume
   - Chargeback Ratio (%)
-  - Risk Level (low / medium / high)
-- Pagination support
-- Explicit **Edit** button per merchant
-- **Add Merchant** button to create new merchants
+  - Risk Level (Low / Medium / High)
+- Search, filter, and sort support
+- Pagination
+- Add Merchant
+- Edit Merchant
+- Reusable form for Add / Edit
+- Modal‑based forms
 
 ---
 
-###  Add / Edit Merchant
-- Single reusable form for both Add & Edit
-- Opens in a modal dialog
-- Prefilled data when editing
-- Client-side validation
-- Updates merchant list instantly
-- Data persisted using `localStorage`
+### ✏️ Add / Edit Merchant
+- Single reusable form component
+- Validation for inputs
+- Prefilled data during edit
+- Updates reflected instantly across:
+  - Merchant table
+  - Dashboard metrics
+  - Charts
+- Data persisted using **localStorage**
 
 ---
 
-### Theme Support
+### 🎨 Theme Support
 - Light / Dark theme toggle
-- Theme-aware colors for:
-  - Tables
-  - Forms
-  - Status & Risk badges
-  - Buttons
-- Theme persisted in `localStorage`
-- CSS variables used everywhere (no hard-coded colors)
+- Theme persisted using `localStorage`
+- CSS variables used everywhere (no hard‑coded colors)
+- Charts, tables, forms, and badges adapt automatically
 
 ---
 
-###  Responsive Design
-- Optimized for mobile, tablet, and desktop
-- Sidebar collapses on mobile
-- Forms and tables adapt to small screens
+### 📱 Responsive Design
+- Desktop, tablet, and mobile friendly
+- Responsive tables and charts
+- Sidebar collapses on small screens
+- Modals optimized for mobile view
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
-- **React** (Vite compatible)
+- **React (Vite)**
 - **JavaScript (ES6+)**
-- **Custom CSS (Theme Variables)**
+- **Recharts** (charts & visualizations)
+- **Custom CSS (CSS variables for theming)**
 - **LocalStorage** (data persistence)
-- No external UI or chart libraries
+- No UI framework or backend required
 
 ---
+
+## 📦 Installation & Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/your-username/Merchant-Ops-Dashboard.git
+cd Merchant-Ops-Dashboard
+
+
+
+  Project Structure
+##   Getting Started
+
+Install dependencies
+      npm install
+React icon library
+      npm install lucide-react
+      npm install recharts
+
+
+Start development server
+      npm run dev
+      Open in browser
+       http://localhost:5173
 
 ##  Project Structure
 
@@ -109,15 +144,3 @@ src/
 ├── App.jsx
 └── main.jsx
 ---
-  Project Structure
-##   Getting Started
-
-Install dependencies
-      npm install
-React icon library
-      npm install lucide-react
-
-Start development server
-      npm run dev
-      Open in browser
-       http://localhost:5173
